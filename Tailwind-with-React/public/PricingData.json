@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": "$29.99/month",
+    "description": "Perfect for beginners who want access to essential gym equipment.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "1 group class per week",
+      "Open gym hours only"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": "$49.99/month",
+    "popular": true,
+    "description": "Great for regular members who want more flexibility and classes.",
+    "features": [
+      "Unlimited gym access",
+      "Locker room access",
+      "5 group classes per week",
+      "Free fitness assessment",
+      "Access to cardio & weight areas"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": "$69.99/month",
+    "description": "Best for fitness enthusiasts who want full access and guidance.",
+    "features": [
+      "24/7 gym access",
+      "Unlimited group classes",
+      "Personal trainer (2 sessions/month)",
+      "Diet plan consultation",
+      "Sauna & steam room access"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Elite Plan",
+    "price": "$99.99/month",
+    "description": "All-inclusive plan with premium facilities and personal coaching.",
+    "features": [
+      "24/7 VIP access",
+      "Unlimited personal training",
+      "Custom diet & workout plan",
+      "Spa & recovery services",
+      "Priority booking for classes"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Student Plan",
+    "price": "$15.99/month",
+    "description": "Affordable plan designed for students with essential features.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "2 group classes per week",
+      "Valid student ID required",
+      "Limited hours access"
+    ]
+  }
+]
